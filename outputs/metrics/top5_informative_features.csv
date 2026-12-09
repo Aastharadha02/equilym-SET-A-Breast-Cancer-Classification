@@ -1,0 +1,6 @@
+rank,feature_name,signed_correlation_with_target,abs_correlation
+1,worst concave points,-0.793566,0.793566
+2,worst perimeter,-0.782914,0.782914
+3,mean concave points,-0.776614,0.776614
+4,worst radius,-0.776454,0.776454
+5,mean perimeter,-0.742636,0.742636

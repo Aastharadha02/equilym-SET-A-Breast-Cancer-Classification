@@ -1,0 +1,3 @@
+class_id,class_label,count,percentage
+0,Malignant,212,37.26
+1,Benign,357,62.74

@@ -1,0 +1,6 @@
+BREAST CANCER DATASET — TWO DATA-SUPPORTED EDA OBSERVATIONS
+=================================================================
+
+Observation 1 (Class Imbalance): The dataset contains 357 Benign (Class 1, 62.74%) samples and 212 Malignant (Class 0, 37.26%) samples out of 569 total records. Because benign cases outnumber malignant cases by roughly 1.68 to 1, evaluating a model by overall accuracy alone can mask missed malignant cases, making malignant-class recall essential.
+
+Observation 2 (Feature Associations & Multicollinearity): Ranked by absolute Pearson correlation with the target (0 = Malignant, 1 = Benign), the top five associated features are worst concave points, worst perimeter, mean concave points, worst radius, mean perimeter, with |r| ranging from 0.7426 to 0.7936 (e.g., 'worst concave points' has signed r = -0.7936). All five show negative signed correlations, indicating that higher measurements tend to co-occur with Malignant (0) samples (note: correlation indicates statistical association, not causation). Additionally, size features exhibit strong collinearity (mean radius vs. mean area r = 0.9874).
